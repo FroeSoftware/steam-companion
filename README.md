@@ -48,10 +48,20 @@ kpackagetool6 -t Plasma/Applet -i .
 
 ## Friends and the API key
 
-Showing friends needs a free Steam Web API key from
-<https://steamcommunity.com/dev/apikey>. Paste it under
-Configure → Friends and use Test key to check it. The key is stored only
-in the widget's settings on your PC and is only sent to Steam.
+Showing friends needs a free Steam Web API key. To get one:
+
+1. Go to <https://steamcommunity.com/dev/apikey> and sign in with your
+   Steam account.
+2. In the **Domain Name** box, type `localhost` — that's the standard
+   entry for personal use, and Steam doesn't check it.
+3. Tick **"I agree to the Steam Web API Terms of Use"** and click
+   **Register**.
+4. Copy the key Steam shows you, paste it under Configure → Friends in
+   the widget, and use **Test key** to check it.
+
+Treat the key like a password: it's tied to your Steam account, so don't
+share it. The widget stores it only in its own settings on your PC and
+only ever sends it to Steam.
 
 ## Privacy
 
