@@ -1,0 +1,25 @@
+"UserLocalConfigStore"
+{
+	"Software"
+	{
+		"Valve"
+		{
+			"Steam"
+			{
+				"apps"
+				{
+					"1001"
+					{
+						"LastPlayed"		"1700000000"
+						"Playtime"		"120"
+					}
+					"1003"
+					{
+						"LastPlayed"		"1700005000"
+						"Playtime"		"45"
+					}
+				}
+			}
+		}
+	}
+}

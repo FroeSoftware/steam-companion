@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "froe"
+            }
+        ],
+        "Category": "Fun and Games",
+        "Description": "Jump back into your Steam games, watch downloads, and see friends online, right from your panel.",
+        "Icon": "images/froe-icon-256.png",
+        "Id": "io.github.froesoftware.steamcompanion",
+        "License": "MIT",
+        "Name": "Steam Companion",
+        "Version": "1.0.0",
+        "Website": "https://froesoftware.github.io/froe.github.io/"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

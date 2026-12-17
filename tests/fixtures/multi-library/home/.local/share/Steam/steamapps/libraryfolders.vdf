@@ -1,0 +1,13 @@
+"libraryfolders"
+{
+	"0"
+	{
+		"path"		"__FIXTURE_HOME__/.local/share/Steam"
+		"label"		""
+	}
+	"1"
+	{
+		"path"		"__FIXTURE_HOME__/Games/SteamLibrary"
+		"label"		""
+	}
+}

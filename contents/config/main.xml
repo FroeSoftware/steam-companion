@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="recentCount" type="Int">
+            <default>3</default>
+        </entry>
+        <entry name="sortBy" type="String">
+            <default>last</default>
+        </entry>
+        <entry name="showDownloads" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="idleBehavior" type="String">
+            <default>hide</default>
+        </entry>
+        <entry name="startSteamOnPlay" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="refreshMinutes" type="Int">
+            <default>1</default>
+        </entry>
+        <entry name="steamPathOverride" type="String">
+            <default></default>
+        </entry>
+        <entry name="excludedLibraries" type="StringList">
+        </entry>
+        <entry name="showLibraryTotals" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showFriends" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="apiKey" type="String">
+            <default></default>
+        </entry>
+        <entry name="themeMode" type="String">
+            <default>follow</default>
+        </entry>
+        <entry name="useAccent" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="matchSystemTransparency" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="customOpacity" type="Int">
+            <default>85</default>
+        </entry>
+        <entry name="badgeDownloads" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="badgeFriends" type="Bool">
+            <default>false</default>
+        </entry>
+    </group>
+</kcfg>
