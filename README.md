@@ -55,7 +55,10 @@ Showing friends needs a free Steam Web API key. To get one:
 2. In the **Domain Name** box, type `localhost` — that's the standard
    entry for personal use, and Steam doesn't check it.
 3. Tick **"I agree to the Steam Web API Terms of Use"** and click
-   **Register**.
+   **Register**. Steam may show a scary warning about API keys and ask
+   you to confirm in the Steam Mobile app — that's normal and appears
+   for everyone, because scammers abuse keys. You're creating this key
+   yourself for your own widget, so it's fine to approve it.
 4. Copy the key Steam shows you, paste it under Configure → Friends in
    the widget, and use **Test key** to check it.
 
