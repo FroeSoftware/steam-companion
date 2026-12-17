@@ -1,7 +1,5 @@
 # Steam Companion
 
-<img src="docs/froe-logo-transparent.png" alt="froe" width="220">
-
 A KDE Plasma widget for your Steam library, by froe.
 
 Jump back into your recent games, watch downloads finish, and see which
