@@ -7,14 +7,6 @@ A KDE Plasma widget for your Steam library, by froe.
 Jump back into your recent games, watch downloads finish, and see which
 friends are online — right from your panel or desktop. Linux PC only.
 
-## Screenshots
-
-| Panel | Popover |
-| --- | --- |
-| ![Panel icon with download badge](docs/screenshots/panel-icon.png) | ![Popover with recent games](docs/screenshots/popover.png) |
-
-![Settings](docs/screenshots/settings-general-light.png)
-
 ## Features
 
 - **Jump back in** — your recent games with last-played time and total
